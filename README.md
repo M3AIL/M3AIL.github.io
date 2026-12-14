@@ -30,11 +30,11 @@
 - [团队新闻](https://m3ail.github.io/news.html)
 - [加入我们](https://m3ail.github.io/joinus.html)
 
-## 仓库说明
-
-本仓库用于维护 M<sup>3</sup>AIL Research Group 官方网站。网站采用静态 HTML、CSS 和 JavaScript 构建，并通过 GitHub Pages 从 `main` 分支根目录自动发布。推送更新后，线上内容通常会在几分钟内生效。
-
 ## 联系方式
 
 - 邮箱：[yujun@hit.edu.cn](mailto:yujun@hit.edu.cn)
 - 地址：哈尔滨工业大学（深圳）信息楼 L 栋 228 室
+
+---
+
+[网站结构](docs/maintenance.md)

@@ -1,1 +1,4 @@
 materials/
+dist/
+.DS_Store
+._*

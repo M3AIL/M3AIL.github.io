@@ -1,0 +1,7 @@
+exclude:
+  - docs
+  - assets
+  - scripts
+  - materials
+  - dist
+  - README.md
