@@ -26,7 +26,6 @@
   transform: translateX(calc((var(--container-width) - var(--image-width)) / 2));
   transition: transform var(--transition-speed) ease-in-out;
   will-change: transform;
-  gap: 5px; /* 新增图片间距 */
 }
 
 .image-item {
@@ -40,7 +39,7 @@
 }
 
 .image-item:hover {
-  transform: scale(calc(var(--image-scale) + 0.05));
+  transform: scale(calc(var(--image-scale) + 0.01));
   z-index: 2;
 }
 
@@ -55,23 +54,105 @@
 
 .pagination-dots {
   position: absolute;
-  bottom: 20px;
+  bottom: 0;
+  padding: 12px 24px 10px;
+  z-index: 3;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
-  gap: 10px;
+  gap: 0;
 }
 
 .dot {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dot::before {
+  content: "";
   width: 12px;
   height: 12px;
   border-radius: 50%;
   background: rgba(255,255,255,0.5);
-  cursor: pointer;
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 0 1px rgba(37, 96, 127, .55);
 }
 
-.dot.active {
+.image-item.paper-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  text-align: center;
+  text-decoration: none;
+  padding: 0 0 28px;
+}
+
+.paper-heading {
+  width: 73%;
+  color: #171717;
+  font: bold 25px/1.55 "Times New Roman", "Noto Serif CJK SC", serif;
+  border-bottom: 5px solid #111;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.paper-slide img {
+  width: 73%;
+  height: auto;
+  box-shadow: none;
+}
+
+@media (max-width: 767px) {
+  .paper-heading {
+    width: 93%;
+    font-size: clamp(18px, 5.6vw, 25px);
+    border-width: 4px;
+  }
+
+  .paper-heading span {
+    display: block;
+  }
+
+  .paper-slide img {
+    width: 93%;
+  }
+}
+
+.slider-container:has(.dot:last-child.active) .dot::before {
+  background: #b2c6cf;
+}
+
+.slider-container:has(.dot:last-child.active) .dot.active::before {
+  background: #25607f;
+}
+
+@media (max-width: 767px) {
+  .slider-container {
+    --image-width: 100%;
+    --image-height: auto;
+    --image-scale: 1;
+    max-width: 450px;
+  }
+
+  .image-item {
+    padding: 0;
+    aspect-ratio: 900 / 990;
+  }
+
+  .image-item:hover {
+    transform: none;
+  }
+}
+
+.dot.active::before {
   background: #fff;
   transform: scale(1.3);
 }

@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 创建分页点
     function createPagination() {
       pagination.innerHTML = items
-        .map((_, i) => `<div class="dot" data-index="${i}"></div>`)
+        .map((_, i) => `<button type="button" class="dot" data-index="${i}" aria-label="切换到第 ${i + 1} 张"></button>`)
         .join('');
       pagination.children[0].classList.add('active');
     }

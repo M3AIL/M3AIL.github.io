@@ -176,3 +176,10 @@
   text-align: center;
   text-indent: 0;
 }
+
+@media (max-width: 767px) {
+  .news-card .news-image.jitai-card {
+    object-fit: contain;
+    background: #25607f;
+  }
+}
