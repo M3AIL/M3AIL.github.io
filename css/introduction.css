@@ -35,6 +35,12 @@
     font-weight: bold;
 }
 
+@media (max-width: 991px) {
+    .paper-item {
+        margin-left: 3rem;
+        overflow-wrap: anywhere;
+    }
+}
 
 .paper-header {
     font-size: 1.4rem;

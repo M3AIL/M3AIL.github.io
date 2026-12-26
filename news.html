@@ -156,14 +156,14 @@
                 </a>
                 <div class="news-header">
                   <div class="news-date"><i class="fa fa-calendar"></i> Jan. 2026</div>
-                  <h3 class="news-title">博士生郝继泰论文 Uni-X 被 ICLR 2026 接收</h3>
+                  <h3 class="news-title" style="text-transform: none;">博士生郝继泰论文 Uni-X 被 ICLR 2026 接收</h3>
                 </div>
                 <div class="news-content">
                   实验室在统一多模态大模型（UMMs）领域取得突破。针对视觉与文本模态间的<b>梯度冲突</b>，博士生<b>郝继泰</b>在<b>俞俊教授</b>、<b>黄强教授</b>指导下提出了 <b>Uni-X</b> 架构。
-                  该架构采用“<b>两端分离，中间共享</b>”的 X 型物理设计，通过隔离底层分布差异，将自注意力计算复杂度从 $O((a+b)^2)$ 优化至 $O(a^2+b^2)$。
+                  该架构采用“<b>两端分离，中间共享</b>”的设计。对于长度分别为 <var>a</var> 和 <var>b</var> 的文本与视觉序列，分离层分别计算自注意力，计算量由联合处理时的 <span class="text-nowrap"><var>O</var>((<var>a</var> + <var>b</var>)<sup>2</sup>)</span> 变为 <span class="text-nowrap"><var>O</var>(<var>a</var><sup>2</sup> + <var>b</var><sup>2</sup>)</span>。
                   实验表明，<b>Uni-X-3B</b> 在图像生成与理解任务上展现出极强的 Scaling 能力，性能匹配甚至超越了 7B 规模的 SOTA 模型。
                   <br/>
-                  <b>论文：</b> Uni-X: Resolving Gradient Conflict in Unified Multimodal Models via Two-End-Separated Architecture
+                  <b>论文：</b> <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/c8c7ae251c1d2241d0f1186ea90bf7c9-Abstract-Conference.html" target="_blank">Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models</a>
                   <br/>
                   <b>作者：</b> Jitai Hao, Hao Liu, Xinyan Xiao, Qiang Huang, Jun Yu
                 </div>
